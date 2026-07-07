@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Full-Stack Developer & Designer</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans antialiased">
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-slate-900/80 border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
+                DEVELOPER.PORTFOLIO
+            </a>
+            <nav class="hidden md:flex space-x-8 text-sm font-medium text-slate-300">
+                <a href="#services" class="hover:text-cyan-400 transition-colors">Services</a>
+                <a href="#projects" class="hover:text-cyan-400 transition-colors">Web Apps</a>
+                <a href="#design" class="hover:text-cyan-400 transition-colors">Graphic Design</a>
+                <a href="#skills" class="hover:text-cyan-400 transition-colors">Skills</a>
+                <a href="#certifications" class="hover:text-cyan-400 transition-colors">Certifications</a>
+                <a href="#contact" class="px-4 py-2 rounded-lg bg-cyan-500 text-slate-950 font-semibold hover:bg-cyan-400 transition-colors">Hire Me</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-32 flex flex-col items-start justify-center min-h-[calc(100vh-4rem)]">
+        <span class="text-cyan-400 font-mono tracking-wider mb-3 block">Bonjour / Hello, I am a</span>
+        <h1 class="text-4xl sm:text-6xl font-extrabold text-white tracking-tight mb-4">
+            Full-Stack Developer
+        </h1>
+        <h2 class="text-3xl sm:text-5xl font-bold text-slate-400 mb-6">
+            & Digital Identity Designer.
+        </h2>
+        <p class="text-base sm:text-xl text-slate-400 max-w-xl mb-10 leading-relaxed">
+            I specialize in engineering secure, robust backend architectures and tailoring high-converting web applications coupled with distinct visual identities.
+        </p>
+        <div class="flex flex-wrap gap-4">
+            <a href="#projects" class="px-6 py-3 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 text-white font-semibold shadow-lg shadow-cyan-500/20 hover:opacity-90 transition-opacity">
+                View My Work
+            </a>
+            <a href="#contact" class="px-6 py-3 rounded-xl border border-slate-700 hover:border-slate-500 font-semibold transition-colors">
+                Let's Talk Business
+            </a>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 border-t border-slate-800">
+        <h2 class="text-3xl font-bold text-white mb-12 flex items-center gap-3">
+            <span class="text-cyan-400 font-mono text-xl">01.</span> Services
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-slate-800/50 border border-slate-800 p-8 rounded-2xl hover:border-slate-700 transition-all group">
+                <div class="text-cyan-400 text-3xl mb-6 group-hover:scale-110 transition-transform inline-block">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3">Custom Web Apps</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                    Tailor-made web systems built using standard MVC architectures. Perfect for robust internal dashboards, management portals, and secure database tools.
+                </p>
+            </div>
+            <div class="bg-slate-800/50 border border-slate-800 p-8 rounded-2xl hover:border-slate-700 transition-all group">
+                <div class="text-cyan-400 text-3xl mb-6 group-hover:scale-110 transition-transform inline-block">
+                    <i class="fa-solid fa-store"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3">Localized E-Commerce</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                    High-conversion online stores with optimized checkout systems, such as dynamic product catalogs integrated directly with WhatsApp messaging.
+                </p>
+            </div>
+            <div class="bg-slate-800/50 border border-slate-800 p-8 rounded-2xl hover:border-slate-700 transition-all group">
+                <div class="text-cyan-400 text-3xl mb-6 group-hover:scale-110 transition-transform inline-block">
+                    <i class="fa-solid fa-palette"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3">Branding & Layouts</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                    Clean interface styles combined with custom typography, vector asset creation, and professional image editing to maximize market credibility.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- WEB APPLICATIONS SECTION (WITH CAROUSELS) -->
+    <section id="projects" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 border-t border-slate-800">
+        <h2 class="text-3xl font-bold text-white mb-12 flex items-center gap-3">
+            <span class="text-cyan-400 font-mono text-xl">02.</span> Web Applications
+        </h2>
+        <div class="space-y-20">
+            
+            <!-- Project 1: Car Rental -->
+            <div class="flex flex-col lg:flex-row gap-8 items-center">
+                <!-- Carousel Container -->
+                <div class="w-full lg:w-1/2 aspect-video bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 shadow-xl relative group">
+                    <div id="carousel1" class="w-full h-full relative">
+                        <!-- Slide 1 -->
+                        <div class="carousel-slide absolute inset-0 transition-opacity duration-500 opacity-100">
+                            <img src="9.jpeg" alt="Dashboard View" class="w-full h-full object-cover">
+                            <span class="absolute bottom-4 left-4 text-xs font-mono bg-slate-950/80 text-cyan-400 px-3 py-1 rounded-md border border-slate-700">Admin Fleet Management Dashboard</span>
+                        </div>
+                        <!-- Slide 2 -->
+                        <div class="carousel-slide absolute inset-0 transition-opacity duration-500 opacity-0 pointer-events-none">
+                            <img src="6.jpeg" alt="Client View" class="w-full h-full object-cover">
+                            <span class="absolute bottom-4 left-4 text-xs font-mono bg-slate-950/80 text-cyan-400 px-3 py-1 rounded-md border border-slate-700">Premium Client Catalog</span>
+                        </div>
+                        <!-- Slide 3 -->
+                        <div class="carousel-slide absolute inset-0 transition-opacity duration-500 opacity-0 pointer-events-none">
+                            <img src="dtbs_struct.png" alt="Database Structure" class="w-full h-full object-cover">
+                            <span class="absolute bottom-4 left-4 text-xs font-mono bg-slate-950/80 text-cyan-400 px-3 py-1 rounded-md border border-slate-700">Relational Database Schemas (MySQL)</span>
+                        </div>
+                    </div>
+                    <!-- Controls -->
+                    <button onclick="moveSlide('carousel1', -1)" class="absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 flex items-center justify-center rounded-full bg-slate-950/60 border border-slate-700 text-white opacity-0 group-hover:opacity-100 transition-opacity hover:bg-cyan-500 hover:text-slate-950">
+                        <i class="fa-solid fa-chevron-left text-sm"></i>
+                    </button>
+                    <button onclick="moveSlide('carousel1', 1)" class="absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 flex items-center justify-center rounded-full bg-slate-950/60 border border-slate-700 text-white opacity-0 group-hover:opacity-100 transition-opacity hover:bg-cyan-500 hover:text-slate-950">
+                        <i class="fa-solid fa-chevron-right text-sm"></i>
+                    </button>
+                </div>
+                
+                <div class="w-full lg:w-1/2">
+                    <span class="text-xs font-mono text-cyan-400 tracking-wider block mb-2">PHP 8 MVC & MYSQL</span>
+                    <h3 class="text-2xl font-bold text-white mb-3">Luxury Car Rental Platform</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        A full-stack rental platform engineered from the ground up using custom object-oriented design patterns. Features clean user session validation, distinct administrative control layers, structural vehicle reservation models, and a centralized tracking interface.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Project 2: Parapharmacy -->
+            <div class="flex flex-col lg:flex-row-reverse gap-8 items-center">
+                <!-- Carousel Container -->
+                <div class="w-full lg:w-1/2 aspect-video bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 shadow-xl relative group">
+                    <div id="carousel2" class="w-full h-full relative">
+                        <!-- Slide 1 -->
+                        <div class="carousel-slide absolute inset-0 transition-opacity duration-500 opacity-100">
+                            <img src="12.jpeg" alt="Catalog View" class="w-full h-full object-cover">
+                            <span class="absolute bottom-4 left-4 text-xs font-mono bg-slate-950/80 text-cyan-400 px-3 py-1 rounded-md border border-slate-700">Responsive E-Commerce Showcase</span>
+                        </div>
+                        <!-- Slide 2 -->
+                        <div class="carousel-slide absolute inset-0 transition-opacity duration-500 opacity-0 pointer-events-none">
+                            <img src="14.jpeg" alt="WhatsApp Integration" class="w-full h-full object-cover">
+                            <span class="absolute bottom-4 left-4 text-xs font-mono bg-slate-950/80 text-cyan-400 px-3 py-1 rounded-md border border-slate-700">Automated WhatsApp Order Engine</span>
+                        </div>
+                    </div>
+                    <!-- Controls -->
+                    <button onclick="moveSlide('carousel2', -1)" class="absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 flex items-center justify-center rounded-full bg-slate-950/60 border border-slate-700 text-white opacity-0 group-hover:opacity-100 transition-opacity hover:bg-cyan-500 hover:text-slate-950">
+                        <i class="fa-solid fa-chevron-left text-sm"></i>
+                    </button>
+                    <button onclick="moveSlide('carousel2', 1)" class="absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 flex items-center justify-center rounded-full bg-slate-950/60 border border-slate-700 text-white opacity-0 group-hover:opacity-100 transition-opacity hover:bg-cyan-500 hover:text-slate-950">
+                        <i class="fa-solid fa-chevron-right text-sm"></i>
+                    </button>
+                </div>
+                
+                <div class="w-full lg:w-1/2">
+                    <span class="text-xs font-mono text-cyan-400 tracking-wider block mb-2">JAVASCRIPT & FRONTEND</span>
+                    <h3 class="text-2xl font-bold text-white mb-3">Premium Parapharmacy Platform</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        A modern digital catalog tailored strictly for fluid client navigation. Built with clean categorizations and smooth product arrays, featuring a direct-action checkout utility that pipes order payloads instantly to the store owner's communication terminal via WhatsApp.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GRAPHIC DESIGN GALLERY SECTION -->
+    <section id="design" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 border-t border-slate-800">
+        <h2 class="text-3xl font-bold text-white mb-4 flex items-center gap-3">
+            <span class="text-cyan-400 font-mono text-xl">03.</span> Graphic Design Gallery
+        </h2>
+        <p class="text-slate-400 text-sm max-w-xl mb-12">
+            Creative typographic layouts, brand structural visual assets, and high-fidelity product imagery enhancements for corporate portfolios.
+        </p>
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+            <!-- Asset 1 -->
+            <div class="bg-slate-800/30 border border-slate-800/80 rounded-2xl overflow-hidden group hover:border-slate-700 transition-colors">
+                <div class="aspect-square bg-slate-800 overflow-hidden">
+                    <img src="menu.png" alt="Branding Concept" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <div class="p-5">
+                    <h4 class="text-white font-bold text-base mb-1">Corporate Visual Identities</h4>
+                    <p class="text-slate-400 text-xs">High-end typographic identity structures and layout assets</p>
+                </div>
+            </div>
+            <!-- Asset 2 -->
+            <div class="bg-slate-800/30 border border-slate-800/80 rounded-2xl overflow-hidden group hover:border-slate-700 transition-colors">
+                <div class="aspect-square bg-slate-800 overflow-hidden">
+                    <img src="post 2.png" alt="Typography Layout" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <div class="p-5">
+                    <h4 class="text-white font-bold text-base mb-1">Vector Layout & Composition</h4>
+                    <p class="text-slate-400 text-xs">Clean marketing mockups and promotional assets</p>
+                </div>
+            </div>
+            <!-- Asset 3 -->
+            <div class="bg-slate-800/30 border border-slate-800/80 rounded-2xl overflow-hidden group hover:border-slate-700 transition-colors">
+                <div class="aspect-square bg-slate-800 overflow-hidden">
+                    <img src="logo.png" alt="Image Enhancement" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <div class="p-5">
+                    <h4 class="text-white font-bold text-base mb-1">Professional Logo</h4>
+                    <p class="text-slate-400 text-xs">Logo for brand </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 border-t border-slate-800">
+        <h2 class="text-3xl font-bold text-white mb-12 flex items-center gap-3">
+            <span class="text-cyan-400 font-mono text-xl">04.</span> Core Toolbox
+        </h2>
+        <div class="flex flex-wrap gap-3">
+            <span class="px-4 py-2 bg-slate-800 border border-slate-700 rounded-xl text-sm text-slate-300 font-medium">PHP (MVC & OOP)</span>
+            <span class="px-4 py-2 bg-slate-800 border border-slate-700 rounded-xl text-sm text-slate-300 font-medium">MySQL / Relational Engines</span>
+            <span class="px-4 py-2 bg-slate-800 border border-slate-700 rounded-xl text-sm text-slate-300 font-medium">JavaScript (ES6+)</span>
+            <span class="px-4 py-2 bg-slate-800 border border-slate-700 rounded-xl text-sm text-slate-300 font-medium">HTML5 & CSS3 Architecture</span>
+            <span class="px-4 py-2 bg-slate-800 border border-slate-700 rounded-xl text-sm text-slate-300 font-medium">Tailwind CSS Utilities</span>
+            <span class="px-4 py-2 bg-slate-800 border border-slate-700 rounded-xl text-sm text-slate-300 font-medium">Graphic Design & Typography Layouts</span>
+            <span class="px-4 py-2 bg-slate-800 border border-slate-700 rounded-xl text-sm text-slate-300 font-medium">Git Version Control</span>
+            <span class="px-4 py-2 bg-slate-800 border border-slate-700 rounded-xl text-sm text-slate-300 font-medium">Microcontroller Logic / Arduino Hardware</span>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS SECTION (IMAGE GRID) -->
+    <section id="certifications" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 border-t border-slate-800">
+        <h2 class="text-3xl font-bold text-white mb-4 flex items-center gap-3">
+            <span class="text-cyan-400 font-mono text-xl">05.</span> Certifications & Credentials
+        </h2>
+        <p class="text-slate-400 text-sm max-w-xl mb-12">
+            Verified professional credentials and specialized technical milestones demonstrating proficiency in artificial intelligence, embedded systems, and core web engineering.
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Certificate 1: ALX AI -->
+            <div class="bg-slate-800/30 border border-slate-800/80 rounded-2xl overflow-hidden group hover:border-slate-700 transition-all duration-300 flex flex-col justify-between">
+                <div class="aspect-[4/3] bg-slate-950 border-b border-slate-800 relative overflow-hidden flex items-center justify-center">
+                    <!-- Image of Certificate -->
+                    <img src="alx.png" alt="ALX AI Career Essentials Certificate" class="w-full h-full object-cover group-hover:scale-102 transition-transform duration-300">
+                    <!-- Subtle hover zoom indicator -->
+                    <div class="absolute inset-0 bg-slate-950/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center pointer-events-none">
+                        <span class="text-xs font-mono bg-slate-900/90 text-cyan-400 px-3 py-1.5 rounded-md border border-slate-700 shadow-xl">
+                            <i class="fa-solid fa-magnifying-glass-plus mr-1"></i> View Full Image
+                        </span>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-mono text-slate-500 block mb-1">ALX Africa</span>
+                    <h4 class="text-white font-bold text-base mb-2 group-hover:text-cyan-400 transition-colors">ALX AI Career Essentials</h4>
+                    <p class="text-slate-400 text-xs leading-relaxed">
+                        Practical credential focusing on artificial intelligence integration, prompt engineering frameworks, and deploying AI solutions to accelerate workplace productivity.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Certificate 2: Arduino Coursera -->
+            <div class="bg-slate-800/30 border border-slate-800/80 rounded-2xl overflow-hidden group hover:border-slate-700 transition-all duration-300 flex flex-col justify-between">
+                <div class="aspect-[4/3] bg-slate-950 border-b border-slate-800 relative overflow-hidden flex items-center justify-center">
+                    <!-- Image of Certificate -->
+                    <img src="arduino.png" alt="The Arduino Platform and C Programming Certificate" class="w-full h-full object-cover group-hover:scale-102 transition-transform duration-300">
+                    <div class="absolute inset-0 bg-slate-950/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center pointer-events-none">
+                        <span class="text-xs font-mono bg-slate-900/90 text-cyan-400 px-3 py-1.5 rounded-md border border-slate-700 shadow-xl">
+                            <i class="fa-solid fa-magnifying-glass-plus mr-1"></i> View Full Image
+                        </span>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-mono text-slate-500 block mb-1">Coursera Technical Credential</span>
+                    <h4 class="text-white font-bold text-base mb-2 group-hover:text-cyan-400 transition-colors">The Arduino Platform and C Programming</h4>
+                    <p class="text-slate-400 text-xs leading-relaxed">
+                        Validation of microcontroller architecture concepts, automated circuit designs, firmware logic deployment, and C programming constraints for hardware control loops.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Certificate 3: Web Fundamentals -->
+            <div class="bg-slate-800/30 border border-slate-800/80 rounded-2xl overflow-hidden group hover:border-slate-700 transition-all duration-300 flex flex-col justify-between">
+                <div class="aspect-[4/3] bg-slate-950 border-b border-slate-800 relative overflow-hidden flex items-center justify-center">
+                    <!-- Image of Certificate -->
+                    <img src="html.png" alt="Introduction to HTML, CSS, & JavaScript Certificate" class="w-full h-full object-cover group-hover:scale-102 transition-transform duration-300">
+                    <div class="absolute inset-0 bg-slate-950/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center pointer-events-none">
+                        <span class="text-xs font-mono bg-slate-900/90 text-cyan-400 px-3 py-1.5 rounded-md border border-slate-700 shadow-xl">
+                            <i class="fa-solid fa-magnifying-glass-plus mr-1"></i> View Full Image
+                        </span>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-mono text-slate-500 block mb-1">Full-Stack Core Tracks</span>
+                    <h4 class="text-white font-bold text-base mb-2 group-hover:text-cyan-400 transition-colors">Introduction to HTML, CSS, & JavaScript</h4>
+                    <p class="text-slate-400 text-xs leading-relaxed">
+                        Foundational certificate certifying proficiency in semantic document structures, responsive interface styling sheets, and asynchronous client-side scripting mechanics.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="max-w-xl mx-auto px-4 py-20 text-center border-t border-slate-800">
+        <h2 class="text-3xl font-bold text-white mb-4">Get In Touch</h2>
+        <p class="text-slate-400 text-sm mb-8 leading-relaxed">
+            Have an application backend to build, a storefront layout to set up, or premium digital materials to design? Drop an inquiry below.
+        </p>
+        <a href="mailto:souhaillaazizi132@gmail.com" class="inline-block px-8 py-4 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 text-white font-bold shadow-lg shadow-cyan-500/20 hover:opacity-90 transition-opacity">
+            Connect Via Email
+        </a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-8 text-center text-xs text-slate-600 border-t border-slate-800/50">
+        &copy; 2026 Developer Portfolio. All rights reserved.
+    </footer>
+
+    <!-- CAROUSEL TRANSITION ENGINE -->
+    <script>
+        function moveSlide(carouselId, direction) {
+            const carousel = document.getElementById(carouselId);
+            const slides = carousel.getElementsByClassName('carousel-slide');
+            let currentActiveIndex = 0;
+
+            // Target current active visible slide index
+            for (let i = 0; i < slides.length; i++) {
+                if (slides[i].classList.contains('opacity-100')) {
+                    currentActiveIndex = i;
+                    break;
+                }
+            }
+
+            // Calculate next safe index bounds loop
+            let nextIndex = currentActiveIndex + direction;
+            if (nextIndex >= slides.length) nextIndex = 0;
+            if (nextIndex < 0) nextIndex = slides.length - 1;
+
+            // Swap out styling tags swiftly
+            slides[currentActiveIndex].classList.remove('opacity-100');
+            slides[currentActiveIndex].classList.add('opacity-0', 'pointer-events-none');
+            
+            slides[nextIndex].classList.remove('opacity-0', 'pointer-events-none');
+            slides[nextIndex].classList.add('opacity-100');
+        }
+    </script>
+</body>
+</html>
